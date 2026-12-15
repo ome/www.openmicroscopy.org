@@ -319,6 +319,12 @@
         },
         {
             "@id": "https://www.openmicroscopy.org/contributors#nicolapapp"
+        },
+        {
+            "@id": "https://www.openmicroscopy.org/contributors#tlambert03"
+        },
+        {
+            "@id": "https://www.openmicroscopy.org/contributors#PEEKPerformer"
         }
     ],
     "name": "Bio-Formats",

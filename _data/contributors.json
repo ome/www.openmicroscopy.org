@@ -538,6 +538,13 @@
             "sameAs": "https://github.com/dimin"
         },
         {
+            "@id": "https://www.openmicroscopy.org/contributors#PEEKPerformer",
+            "@type": "Person",
+            "familyName": "Ferland",
+            "givenName": "Brenden",
+            "sameAs": "https://github.com/PEEKPerformer"
+        },
+        {
             "@id": "https://www.openmicroscopy.org/contributors#PremyslFiala",
             "@type": "Person",
             "affiliation": [

@@ -42,7 +42,7 @@ defaults:
 future: true
 
 bf:
- version: 8.5.0
+ version: 9.0.0
 
 omero:
  version: 5.6.18
